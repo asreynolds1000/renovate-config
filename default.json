@@ -1,0 +1,5 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Repositories on this account use the shared policy from ASR-Enterprises-LLC/renovate-config.",
+  "extends": ["github>ASR-Enterprises-LLC/renovate-config"]
+}
